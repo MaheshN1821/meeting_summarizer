@@ -50,7 +50,7 @@ function App() {
   const [darkMode, setDarkMode] = useState(false);
   const [toast, setToast] = useState(null);
 
-  const API_URL = "http://localhost:3000/api";
+  const API_URL = "https://meeting-summarizer-backend-three.vercel.app/api";
 
   const showToast = (message, type = "success") => {
     setToast({ message, type });
