@@ -10,8 +10,8 @@ dotenv.config();
 const app = express();
 
 const allowedOrigins = [
-  "https://ai-meeting-summarizer.vercel.app",
-  "https://www.ai-meeting-summarizer.vercel.app",
+  "https://ai-meeting-summarizer-eta.vercel.app",
+  "https://www.ai-meeting-summarizer-eta.vercel.app",
 ];
 
 const corsOptions = {
